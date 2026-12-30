@@ -169,3 +169,6 @@ pub mod transitive {
         let _ = passthrough(flag);
     }
 }
+
+//@check-pass
+//@compile-flags: -Aunused

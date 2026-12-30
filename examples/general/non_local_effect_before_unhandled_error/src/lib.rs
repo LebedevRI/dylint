@@ -287,6 +287,6 @@ fn emit_warning(cx: &LateContext<'_>, callee: &str, fn_span: Span, info: &NonLoc
 }
 
 #[test]
-fn ui() {
-    dylint_testing::ui_test_example(env!("CARGO_PKG_NAME"), "ui");
+fn ui() -> dylint_testing::Result<()> {
+    dylint_testing::ui_test_example(env!("CARGO_PKG_NAME"), "ui")
 }
