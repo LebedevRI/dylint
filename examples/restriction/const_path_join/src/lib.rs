@@ -54,7 +54,7 @@ dylint_linting::declare_late_lint! {
     /// [`std::path::Path`]: https://doc.rust-lang.org/std/path/struct.Path.html
     pub CONST_PATH_JOIN,
     Warn,
-    "joining of constant path components"
+    "joining of constant path components",
 }
 
 enum ComponentType<'tcx> {

@@ -93,7 +93,7 @@ dylint_linting::impl_late_lint! {
     pub WRONG_SERIALIZE_STRUCT_ARG,
     Warn,
     "calls to serialization methods with incorrect `len` arguments",
-    WrongSerializeStructArg::default()
+    WrongSerializeStructArg::default(),
 }
 
 struct SerializationState {

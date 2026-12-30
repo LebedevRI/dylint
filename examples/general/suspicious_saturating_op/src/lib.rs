@@ -47,7 +47,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub SUSPICIOUS_SATURATING_OP,
     Warn,
-    "consecutive saturating operations"
+    "consecutive saturating operations",
 }
 
 const SIGNED_OR_UNSIGNED: &[[&str; 2]] = &[

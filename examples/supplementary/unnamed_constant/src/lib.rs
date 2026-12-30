@@ -44,7 +44,7 @@ dylint_linting::impl_late_lint! {
     pub UNNAMED_CONSTANT,
     Warn,
     "unnamed constants, aka magic numbers",
-    UnnamedConstant::new()
+    UnnamedConstant::new(),
 }
 
 #[derive(Deserialize)]

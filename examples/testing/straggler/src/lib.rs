@@ -17,7 +17,7 @@ dylint_linting::declare_late_lint! {
     /// This lint does nothing.
     pub STRAGGLER,
     Allow,
-    "this lint does nothing"
+    "this lint does nothing",
 }
 
 impl<'tcx> LateLintPass<'tcx> for Straggler {}

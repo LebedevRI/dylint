@@ -52,7 +52,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub MISLEADING_VARIABLE_NAME,
     Warn,
-    "variables whose names suggest they have types other than the ones they have"
+    "variables whose names suggest they have types other than the ones they have",
 }
 
 impl<'tcx> LateLintPass<'tcx> for MisleadingVariableName {

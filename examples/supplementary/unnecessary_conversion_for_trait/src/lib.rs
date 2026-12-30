@@ -72,7 +72,7 @@ dylint_linting::impl_late_lint! {
     pub UNNECESSARY_CONVERSION_FOR_TRAIT,
     Warn,
     "unnecessary calls that preserve trait behavior",
-    UnnecessaryConversionForTrait::default()
+    UnnecessaryConversionForTrait::default(),
 }
 
 #[derive(Default)]

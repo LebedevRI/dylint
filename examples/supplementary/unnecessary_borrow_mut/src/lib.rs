@@ -55,7 +55,7 @@ dylint_linting::declare_late_lint! {
     /// [`RefCell::borrow`]: https://doc.rust-lang.org/std/cell/struct.RefCell.html#method.borrow
     pub UNNECESSARY_BORROW_MUT,
     Warn,
-    "calls to `RefCell::borrow_mut` that could be `RefCell::borrow`"
+    "calls to `RefCell::borrow_mut` that could be `RefCell::borrow`",
 }
 
 impl<'tcx> LateLintPass<'tcx> for UnnecessaryBorrowMut {

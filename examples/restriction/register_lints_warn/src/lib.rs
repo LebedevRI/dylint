@@ -63,7 +63,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub REGISTER_LINTS_WARN,
     Warn,
-    "calls to `rustc_errors::DiagCtxtHandle::warn` in a `register_lints` function"
+    "calls to `rustc_errors::DiagCtxtHandle::warn` in a `register_lints` function",
 }
 
 impl<'tcx> LateLintPass<'tcx> for RegisterLintsWarn {

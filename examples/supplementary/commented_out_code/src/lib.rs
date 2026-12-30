@@ -49,7 +49,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub COMMENTED_OUT_CODE,
     Warn,
-    "code that has been commented out"
+    "code that has been commented out",
 }
 
 impl<'tcx> LateLintPass<'tcx> for CommentedOutCode {

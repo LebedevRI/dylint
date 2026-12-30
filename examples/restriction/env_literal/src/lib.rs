@@ -44,7 +44,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub ENV_LITERAL,
     Warn,
-    "environment variables referred to with string literals"
+    "environment variables referred to with string literals",
 }
 
 static ENV_VAR: PathLookup = value_path!(std::env::var);

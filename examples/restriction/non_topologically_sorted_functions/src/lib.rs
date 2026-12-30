@@ -66,7 +66,7 @@ dylint_linting::impl_late_lint! {
     pub NON_TOPOLOGICALLY_SORTED_FUNCTIONS,
     Warn,
     "Enforce callers before callees and compatible call ordering among module-local functions",
-    NonTopologicallySortedFunctions::new()
+    NonTopologicallySortedFunctions::new(),
 }
 
 #[derive(Default, Deserialize)]

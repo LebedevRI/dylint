@@ -51,7 +51,7 @@ dylint_linting::impl_late_lint! {
     pub COLLAPSIBLE_UNWRAP,
     Warn,
     "an `unwrap` that could be combined with an `expect` or `unwrap` using `and_then`",
-    CollapsibleUnwrap::default()
+    CollapsibleUnwrap::default(),
 }
 
 #[derive(Default)]

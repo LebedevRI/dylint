@@ -46,7 +46,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub CONCATENABLE_FORMAT_ARGS,
     Warn,
-    "`format!(...)` invocations where `concat!(...)` could be used instead"
+    "`format!(...)` invocations where `concat!(...)` could be used instead",
 }
 
 impl<'tcx> LateLintPass<'tcx> for ConcatenableFormatArgs {

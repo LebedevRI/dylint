@@ -58,7 +58,7 @@ dylint_linting::declare_late_lint! {
 
     pub ARG_ITER,
     Warn,
-    "functions taking `Iterator` trait bounds when `IntoIterator` would be more flexible"
+    "functions taking `Iterator` trait bounds when `IntoIterator` would be more flexible",
 }
 
 impl<'tcx> LateLintPass<'tcx> for ArgIter {

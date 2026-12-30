@@ -46,7 +46,7 @@ dylint_linting::impl_late_lint! {
     pub UNREADABLE_COOKED_STRING_LITERAL,
     Warn,
     "cooked string literals that would be more readable as raw string literals",
-    UnreadableCookedStringLiteral::default()
+    UnreadableCookedStringLiteral::default(),
 }
 
 #[derive(Default)]

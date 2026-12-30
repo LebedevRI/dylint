@@ -72,7 +72,7 @@ dylint_linting::declare_late_lint! {
     ///   https://rust-lang.github.io/rust-clippy/master/#redundant_closure_for_method_calls
     pub REF_AWARE_REDUNDANT_CLOSURE_FOR_METHOD_CALLS,
     Warn,
-    "a ref-aware fork of `redundant_closure_for_method_calls`"
+    "a ref-aware fork of `redundant_closure_for_method_calls`",
 }
 
 impl<'tcx> LateLintPass<'tcx> for RefAwareRedundantClosureForMethodCalls {
