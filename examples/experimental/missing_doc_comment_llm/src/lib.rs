@@ -112,7 +112,7 @@ dylint_linting::impl_late_lint! {
     pub MISSING_DOC_COMMENT_LLM,
     Warn,
     "description goes here",
-    MissingDocCommentLlm::new()
+    MissingDocCommentLlm::new(),
 }
 
 #[derive(Default, Deserialize)]

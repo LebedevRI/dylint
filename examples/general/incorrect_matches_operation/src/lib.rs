@@ -56,7 +56,7 @@ dylint_linting::declare_pre_expansion_lint! {
     /// ```
     pub INCORRECT_MATCHES_OPERATION,
     Warn,
-    "inefficient `matches!` macro use"
+    "inefficient `matches!` macro use",
 }
 
 impl EarlyLintPass for IncorrectMatchesOperation {

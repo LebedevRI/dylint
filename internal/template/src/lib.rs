@@ -31,7 +31,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub FILL_ME_IN,
     Warn,
-    "description goes here"
+    "description goes here",
 }
 
 impl<'tcx> LateLintPass<'tcx> for FillMeIn {

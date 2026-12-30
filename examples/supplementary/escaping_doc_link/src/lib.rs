@@ -42,7 +42,7 @@ dylint_linting::impl_late_lint! {
     pub ESCAPING_DOC_LINK,
     Warn,
     "doc comment links that escape their packages",
-    EscapingDocLink::default()
+    EscapingDocLink::default(),
 }
 
 #[derive(Default)]

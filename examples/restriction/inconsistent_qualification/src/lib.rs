@@ -59,7 +59,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub INCONSISTENT_QUALIFICATION,
     Warn,
-    "inconsistent qualification of module items"
+    "inconsistent qualification of module items",
 }
 
 impl<'tcx> LateLintPass<'tcx> for InconsistentQualification {

@@ -53,7 +53,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub ASSERT_EQ_ARG_MISORDERING,
     Warn,
-    "`assert_eq!(actual, expected)`"
+    "`assert_eq!(actual, expected)`",
 }
 
 impl<'tcx> LateLintPass<'tcx> for AssertEqArgMisordering {

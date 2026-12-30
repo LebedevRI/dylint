@@ -39,7 +39,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub QUESTION_MARK_IN_EXPRESSION,
     Warn,
-    "`?` operators embedded within an expression"
+    "`?` operators embedded within an expression",
 }
 
 impl<'tcx> LateLintPass<'tcx> for QuestionMarkInExpression {

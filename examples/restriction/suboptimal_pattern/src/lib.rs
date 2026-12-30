@@ -73,7 +73,7 @@ dylint_linting::impl_late_lint! {
     pub SUBOPTIMAL_PATTERN,
     Warn,
     "patterns that could perform additional destructuring",
-    SuboptimalPattern::new()
+    SuboptimalPattern::new(),
 }
 
 #[derive(Deserialize)]

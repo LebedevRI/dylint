@@ -34,7 +34,7 @@ dylint_linting::declare_late_lint! {
     /// ```
     pub METHOD_CALL_ON_LITERAL,
     Warn,
-    "method calls on literals"
+    "method calls on literals",
 }
 
 impl<'tcx> LateLintPass<'tcx> for MethodCallOnLiteral {

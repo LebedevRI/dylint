@@ -91,7 +91,7 @@ dylint_linting::impl_late_lint! {
     pub REDUNDANT_REFERENCE,
     Warn,
     "reference fields used only to read one copyable subfield",
-    RedundantReference::new()
+    RedundantReference::new(),
 }
 
 #[derive(Deserialize)]

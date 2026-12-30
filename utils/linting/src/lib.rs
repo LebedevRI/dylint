@@ -42,7 +42,7 @@
 //! - a call to `declare_lint!`
 //! - a call to [`declare_lint_pass!`]
 //!
-//! For example, `declare_late_lint!(vis NAME, Level, "description")` expands to the following:
+//! For example, `declare_late_lint!(vis NAME, Level, "description",)` expands to the following:
 //!
 //! ```rust,ignore
 //! dylint_linting::dylint_library!();
@@ -57,7 +57,7 @@
 //!     lint_store.register_late_lint_pass(Box::new(|_| Box::new(Name)));
 //! }
 //!
-//! dylint_linting::declare_lint!(vis NAME, Level, "description");
+//! dylint_linting::declare_lint!(vis NAME, Level, "description",);
 //!
 //! dylint_linting::declare_lint_pass!(Name => [NAME]);
 //! ```

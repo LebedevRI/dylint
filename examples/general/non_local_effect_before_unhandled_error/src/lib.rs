@@ -107,7 +107,7 @@ dylint_linting::impl_late_lint! {
     pub NON_LOCAL_EFFECT_BEFORE_UNHANDLED_ERROR,
     Warn,
     "unhandled errors from functions with non-local effects before error return",
-    NonLocalEffectBeforeUnhandledError::new()
+    NonLocalEffectBeforeUnhandledError::new(),
 }
 
 #[derive(Deserialize)]
